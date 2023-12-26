@@ -1,9 +1,13 @@
+/**
+ *Submitted for verification at Etherscan.io on 2023-12-26
+*/
+
 pragma solidity ^0.8.19;
 
 // ----------------------------------------------------------------------------
 // StealthChad v 0.8.0 - Experiments in ERC-5564: Stealth Addresses
 //
-// Deployed to Sepolia
+// Deployed to Sepolia 0x3834bcA9093e375893D65975ad765179A149D017
 //
 // https://github.com/bokkypoobah/StealthChad
 //
