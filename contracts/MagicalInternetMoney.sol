@@ -1,9 +1,13 @@
-pragma solidity ^0.8.19;
+/**
+ *Submitted for verification at Etherscan.io on 2024-07-04
+*/
+
+pragma solidity ^0.8.23;
 
 // ----------------------------------------------------------------------------
-// MagicalInternetMoney v0.8.2 - Experiments in ERC-5564: Stealth Addresses
+// MagicalInternetMoney v0.8.3 - Experiments in ERC-5564: Stealth Addresses
 //
-// Deployed to Sepolia
+// Deployed to Sepolia 0xAd4EFaB0A1c32184c6254e07eb6D26A3AaEB0Ae2
 //
 // https://github.com/bokkypoobah/MagicalInternetMoney
 //
